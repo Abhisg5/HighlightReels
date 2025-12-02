@@ -1,0 +1,66 @@
+//
+//  Config.swift
+//  Highlights
+//
+//  IMPORTANT: This file should NOT be committed to git!
+//  Add Config.swift to .gitignore
+//
+//  Copy this file to Config.swift and fill in your production values
+//
+
+import Foundation
+
+enum Config {
+    // MARK: - Twilio SMS Service
+    static let twilioAccountSID = "your-twilio-account-sid"
+    static let twilioAuthToken = "your-twilio-auth-token"
+    static let twilioFromNumber = "+1234567890" // Your Twilio phone number
+    
+    // MARK: - Backend Service
+    // Option 1: Firebase (use FirebaseBackendService)
+    static let firebaseProjectID = "your-firebase-project-id"
+    
+    // Option 2: Custom Backend API
+    static let backendURL = "https://your-api.com"
+    static let backendAPIKey = "your-api-key"
+    
+    // MARK: - AI Story Service
+    // Option 1: OpenAI
+    static let openAIAPIKey = "sk-your-openai-key"
+    static let openAIModel = "gpt-4"
+    
+    // Option 2: Anthropic Claude
+    static let anthropicAPIKey = "your-anthropic-key"
+    
+    // Option 3: Custom AI API
+    static let aiServiceURL = "https://your-ai-api.com"
+    static let aiServiceKey = "your-ai-api-key"
+    
+    // MARK: - Video Storage
+    // Option 1: Firebase Storage
+    static let firebaseStorageBucket = "your-project.appspot.com"
+    
+    // Option 2: AWS S3
+    static let awsS3Bucket = "your-bucket-name"
+    static let awsAccessKey = "your-access-key"
+    static let awsSecretKey = "your-secret-key"
+    static let awsRegion = "us-east-1"
+    
+    // Option 3: Google Cloud Storage
+    static let gcsBucket = "your-bucket-name"
+    static let gcsProjectID = "your-project-id"
+    
+    // MARK: - Push Notifications
+    // APNs key is handled server-side, but you may need:
+    static let pushNotificationTopic = "com.yourcompany.highlightreel"
+    
+    // MARK: - Environment
+    static var isProduction: Bool {
+        #if DEBUG
+        return false
+        #else
+        return true
+        #endif
+    }
+}
+

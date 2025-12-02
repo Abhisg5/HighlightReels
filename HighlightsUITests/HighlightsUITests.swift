@@ -1,6 +1,6 @@
 //
-//  HighlightsUITests.swift
-//  HighlightsUITests
+//  HighlightReelsUITests.swift
+//  HighlightReelsUITests
 //
 //  Created by Abhi Gaddipati on 12/1/25.
 //

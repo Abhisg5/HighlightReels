@@ -6,6 +6,19 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		B07807A12EDE95CD0089C218 /* FirebaseAI in Frameworks */ = {isa = PBXBuildFile; productRef = B07807A02EDE95CD0089C218 /* FirebaseAI */; };
+		B07807A32EDE95CD0089C218 /* FirebaseAILogic in Frameworks */ = {isa = PBXBuildFile; productRef = B07807A22EDE95CD0089C218 /* FirebaseAILogic */; };
+		B07807A52EDE95CD0089C218 /* FirebaseAnalytics in Frameworks */ = {isa = PBXBuildFile; productRef = B07807A42EDE95CD0089C218 /* FirebaseAnalytics */; };
+		B07807A72EDE95CD0089C218 /* FirebaseAnalyticsCore in Frameworks */ = {isa = PBXBuildFile; productRef = B07807A62EDE95CD0089C218 /* FirebaseAnalyticsCore */; };
+		B07807A92EDE95CD0089C218 /* FirebaseAnalyticsIdentitySupport in Frameworks */ = {isa = PBXBuildFile; productRef = B07807A82EDE95CD0089C218 /* FirebaseAnalyticsIdentitySupport */; };
+		B07807AF2EDE9D760089C218 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = B07807AE2EDE9D760089C218 /* FirebaseAuth */; };
+		B07807B12EDE9D760089C218 /* FirebaseCore in Frameworks */ = {isa = PBXBuildFile; productRef = B07807B02EDE9D760089C218 /* FirebaseCore */; };
+		B07807B32EDE9D760089C218 /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = B07807B22EDE9D760089C218 /* FirebaseFirestore */; };
+		B07807B52EDE9D760089C218 /* FirebaseStorage in Frameworks */ = {isa = PBXBuildFile; productRef = B07807B42EDE9D760089C218 /* FirebaseStorage */; };
+		B07807B72EDE9D760089C218 /* FirebaseStorageCombine-Community in Frameworks */ = {isa = PBXBuildFile; productRef = B07807B62EDE9D760089C218 /* FirebaseStorageCombine-Community */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		B07806B82EDE71E50089C218 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -52,6 +65,16 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				B07807A32EDE95CD0089C218 /* FirebaseAILogic in Frameworks */,
+				B07807AF2EDE9D760089C218 /* FirebaseAuth in Frameworks */,
+				B07807B72EDE9D760089C218 /* FirebaseStorageCombine-Community in Frameworks */,
+				B07807B52EDE9D760089C218 /* FirebaseStorage in Frameworks */,
+				B07807A92EDE95CD0089C218 /* FirebaseAnalyticsIdentitySupport in Frameworks */,
+				B07807A12EDE95CD0089C218 /* FirebaseAI in Frameworks */,
+				B07807B12EDE9D760089C218 /* FirebaseCore in Frameworks */,
+				B07807B32EDE9D760089C218 /* FirebaseFirestore in Frameworks */,
+				B07807A52EDE95CD0089C218 /* FirebaseAnalytics in Frameworks */,
+				B07807A72EDE95CD0089C218 /* FirebaseAnalyticsCore in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -112,6 +135,16 @@
 			);
 			name = Highlights;
 			packageProductDependencies = (
+				B07807A02EDE95CD0089C218 /* FirebaseAI */,
+				B07807A22EDE95CD0089C218 /* FirebaseAILogic */,
+				B07807A42EDE95CD0089C218 /* FirebaseAnalytics */,
+				B07807A62EDE95CD0089C218 /* FirebaseAnalyticsCore */,
+				B07807A82EDE95CD0089C218 /* FirebaseAnalyticsIdentitySupport */,
+				B07807AE2EDE9D760089C218 /* FirebaseAuth */,
+				B07807B02EDE9D760089C218 /* FirebaseCore */,
+				B07807B22EDE9D760089C218 /* FirebaseFirestore */,
+				B07807B42EDE9D760089C218 /* FirebaseStorage */,
+				B07807B62EDE9D760089C218 /* FirebaseStorageCombine-Community */,
 			);
 			productName = Highlights;
 			productReference = B07806AA2EDE71E40089C218 /* Highlights.app */;
@@ -195,6 +228,9 @@
 			);
 			mainGroup = B07806A12EDE71E40089C218;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				B078079F2EDE95CD0089C218 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = B07806AB2EDE71E40089C218 /* Products */;
 			projectDirPath = "";
@@ -395,11 +431,18 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Highlights/Highlights.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = 4Q3KR4C7VJ;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSCalendarsUsageDescription = "HighlightReels uses your calendar to mention events in your reels.";
+				INFOPLIST_KEY_NSHealthClinicalHealthRecordsShareUsageDescription = "Requesting Access for HighlightReels to get your recent Health Data to make HighlightReels.";
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "HighlightReels uses your health data to include steps and workouts in your highlight reels.";
+				INFOPLIST_KEY_NSHealthUpdateUsageDescription = "Requesting Access for HighlightReels to get your recent Health Data to make HighlightReels.";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "HighlightReels needs permission to save videos to your photo library.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "HighlightReels needs access to your photos to create highlight reels.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -427,11 +470,18 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Highlights/Highlights.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = 4Q3KR4C7VJ;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSCalendarsUsageDescription = "HighlightReels uses your calendar to mention events in your reels.";
+				INFOPLIST_KEY_NSHealthClinicalHealthRecordsShareUsageDescription = "Requesting Access for HighlightReels to get your recent Health Data to make HighlightReels.";
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "HighlightReels uses your health data to include steps and workouts in your highlight reels.";
+				INFOPLIST_KEY_NSHealthUpdateUsageDescription = "Requesting Access for HighlightReels to get your recent Health Data to make HighlightReels.";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "HighlightReels needs permission to save videos to your photo library.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "HighlightReels needs access to your photos to create highlight reels.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -578,6 +628,70 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		B078079F2EDE95CD0089C218 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.6.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		B07807A02EDE95CD0089C218 /* FirebaseAI */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B078079F2EDE95CD0089C218 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAI;
+		};
+		B07807A22EDE95CD0089C218 /* FirebaseAILogic */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B078079F2EDE95CD0089C218 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAILogic;
+		};
+		B07807A42EDE95CD0089C218 /* FirebaseAnalytics */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B078079F2EDE95CD0089C218 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAnalytics;
+		};
+		B07807A62EDE95CD0089C218 /* FirebaseAnalyticsCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B078079F2EDE95CD0089C218 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAnalyticsCore;
+		};
+		B07807A82EDE95CD0089C218 /* FirebaseAnalyticsIdentitySupport */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B078079F2EDE95CD0089C218 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAnalyticsIdentitySupport;
+		};
+		B07807AE2EDE9D760089C218 /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B078079F2EDE95CD0089C218 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		B07807B02EDE9D760089C218 /* FirebaseCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B078079F2EDE95CD0089C218 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCore;
+		};
+		B07807B22EDE9D760089C218 /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B078079F2EDE95CD0089C218 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+		B07807B42EDE9D760089C218 /* FirebaseStorage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B078079F2EDE95CD0089C218 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseStorage;
+		};
+		B07807B62EDE9D760089C218 /* FirebaseStorageCombine-Community */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B078079F2EDE95CD0089C218 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = "FirebaseStorageCombine-Community";
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = B07806A22EDE71E40089C218 /* Project object */;
 }
